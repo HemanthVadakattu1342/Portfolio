@@ -1,0 +1,162 @@
+%-------------------------------------------------------------
+% Hemanth Vadakattu - Cybersecurity / SOC Analyst Internship Resume
+% ATS-friendly: single column, standard fonts, no images/tables
+% Search for "ADD" to find every placeholder still to fill in.
+%-------------------------------------------------------------
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+%\usepackage{lmodern} % enable on Overleaf for nicer fonts
+\usepackage[margin=0.42in,top=0.2in,bottom=0.18in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\linespread{0.92}
+
+% Section headings: small caps + rule
+\titleformat{\section}{\large\scshape\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2pt}{1.5pt}
+
+% Bullet lists
+\setlist[itemize]{leftmargin=1.1em,itemsep=0pt,topsep=0.5pt,parsep=0pt,partopsep=0pt}
+
+% Placeholder marker (easy to spot; remove colour once filled in)
+\newcommand{\ph}[1]{\textcolor{red}{\textbf{[#1]}}}
+
+% \entry{Bold left}{Right}{Italic left}{Italic right}
+\newcommand{\entry}[4]{%
+  \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill \textit{#4}\par}
+
+% \entryone{Bold left}{Right}
+\newcommand{\entryone}[2]{\textbf{#1}\hfill #2\par}
+
+\begin{document}
+
+%---------------- HEADER ----------------
+\begin{center}
+  {\large\bfseries Hemanth Vadakattu}\\[0.5pt]
+  \small Cybersecurity \textbar{} SOC Analysis \textbar{} Network Security\\[0.5pt]
+  \normalsize
+  Vijayawada, Andhra Pradesh, India \textbar{}
+  +91-9492566704 \textbar{}
+  \href{mailto:hemanthvadakattu@gmail.com}{hemanthvadakattu@gmail.com} \textbar{}
+  \href{https://github.com/HemanthVadakattu1342}{GitHub} \textbar{}
+  \href{https://www.linkedin.com/in/hemanth-vadakattu-54139b330/}{LinkedIn}
+\end{center}
+
+%---------------- SUMMARY ----------------
+\section{Summary}
+Third-year Computer Science and Engineering student specializing in Cybersecurity at KL University, with hands-on experience in Python, Linux, networking, Nmap, Flask, SQL, and Microsoft Azure. Focused on SOC Analysis and Network Security, with practical exposure to security tooling, cloud disaster recovery, and cybersecurity-focused hackathons. \ph{ADD a hands-on blue-team item here once you have one, e.g. a Wireshark/SIEM lab}\\
+\textbf{Interested Areas:} SOC Analysis, Network Security, Cloud Computing, Cybersecurity
+
+%---------------- TECHNICAL SKILLS ----------------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0pt,label={},itemsep=1.5pt]
+  \item \textbf{Programming:} C++, Python, SQL, Embedded C
+  \item \textbf{Cybersecurity:} Network Security, Linux, Nmap, SOC Fundamentals, Cybersecurity Fundamentals
+  \item \textbf{Networking:} TCP/IP, OSI Model, Network Troubleshooting
+  \item \textbf{Cloud:} Microsoft Azure, Azure App Service, Azure SQL, Resource Groups
+  \item \textbf{Web and Tools:} HTML, CSS, JavaScript, Flask, REST APIs, Git, GitHub, Docker, Postman, MySQL
+\end{itemize}
+
+%---------------- PROJECTS ----------------
+\section{Projects}
+
+\entry{CipherCheck -- Password Strength Analyzer}{2026}
+      {Python, Flask, HTML, CSS, JavaScript}{\ph{ADD GITHUB LINK}}
+\begin{itemize}
+  \item Developed a web-based password security analyzer using Python and Flask with interactive frontend validation.
+  \item Evaluated passwords using length, character diversity, and security-strength criteria.
+\end{itemize}
+
+\vspace{0.5pt}
+\entry{Azure Multi-Region Active-Passive Architecture}{2026}
+      {Microsoft Azure, Azure App Service, Azure SQL}{\ph{ADD GITHUB LINK}}
+\begin{itemize}
+  \item Designed a 2-region active-passive architecture using Azure App Service and Azure SQL for disaster recovery.
+  \item Configured primary and standby environments and analyzed failover, RPO, replication lag, availability, and infrastructure cost.
+\end{itemize}
+
+\vspace{0.5pt}
+\entry{EDITH -- Python Voice Assistant}{2026}
+      {Python, Flask, REST APIs, HTML, JavaScript}{\ph{ADD GITHUB LINK}}
+\begin{itemize}
+  \item Built a Python voice assistant with a Flask backend, REST APIs, and a browser-based dashboard.
+  \item Resolved text-to-speech and audio-processing issues and documented project setup and usage.
+\end{itemize}
+
+\vspace{0.5pt}
+\entry{IoT Smart Car -- Obstacle Detection}{2025}
+      {Arduino, Ultrasonic Sensor, Embedded C}{}
+\begin{itemize}
+  \item Built an Arduino-based obstacle-detection prototype using an ultrasonic sensor.
+  \item Programmed automated collision-avoidance responses using Embedded C.
+\end{itemize}
+
+%---------------- HACKATHONS ----------------
+\section{Hackathons and Competitions}
+
+\entry{Skill Palaver Hackathon -- Slot 1}{26--27 Sep 2026}
+      {Azure Multi-Region Active-Passive Architecture}{\ph{ADD MODE/LOCATION}}
+\begin{itemize}
+  \item Collaborated in an 8-member team to design and demonstrate a 2-region Azure disaster-recovery architecture.
+\end{itemize}
+
+\vspace{0.5pt}
+\entry{NexBuildOn Hack 2026}{2026}
+      {Cybersecurity and Digital Privacy}{\ph{ADD MODE/LOCATION}}
+\begin{itemize}
+  \item Collaborated on a cybersecurity-focused solution addressing digital privacy within the hackathon timeframe.
+  \item \ph{ADD what you actually built, e.g. a privacy scanner, phishing detector, or data-exposure checker, and the technologies used}
+\end{itemize}
+
+\vspace{0.5pt}
+\entry{Flipkart GRiD 8.0}{2026}
+      {Engineering Challenge}{\ph{ADD MODE/LOCATION}}
+\begin{itemize}
+  \item Advanced to Round 2 and participated in programming and problem-solving challenges.
+  \item \ph{ADD the specific problem statement and your contribution}
+\end{itemize}
+
+\vspace{0.5pt}
+\entry{CodeVeda Suraksha Hackathon}{2025}
+      {Team Lead, Women's Safety Prototype}{}
+\begin{itemize}
+  \item Led a 4-member team in developing and presenting \textit{Suraksha}, a women's-safety technology prototype.
+  \item \ph{ADD technologies used and your specific contribution}
+\end{itemize}
+
+%---------------- CERTIFICATIONS ----------------
+\section{Certifications}
+\entryone{Google Cybersecurity Certificate}{2026}
+\entryone{Ethical Hacking Certification -- \ph{ADD ISSUER/PLATFORM}}{2026}
+\entryone{Introduction to Networking -- \ph{ADD ISSUER/PLATFORM}}{2025}
+\entryone{Linux 100 Fundamentals -- \ph{ADD ISSUER/PLATFORM}}{2025}
+
+%---------------- EDUCATION ----------------
+\section{Education}
+\entry{KL University, Vijayawada}{2024 -- 2028}
+      {B.Tech, Computer Science and Engineering -- Cybersecurity}{CGPA: 8.95}
+\vspace{0.5pt}
+
+\entry{Sri Chaitanya Junior Kalasala}{2022 -- 2024}
+      {Intermediate (Class XII)}{76.5\%}
+\vspace{0.5pt}
+
+\entry{Bhashyam EM High School}{2021 -- 2022}
+      {Secondary School Certificate (Class X)}{76\%}
+
+%---------------- LEADERSHIP ----------------
+\section{Leadership and Activities}
+\entryone{Core Member, Cyber Security and Ethical Hacking Club, KL University}{Aug 2026 -- Present}
+\ph{ADD 1--2 specific activities, e.g. workshops, CTFs, sessions}
+
+\entryone{Team Lead, Design Thinking and Innovation}{Jul 2024 -- Dec 2024}
+
+\end{document}
